@@ -67,3 +67,6 @@ actionable business recommendations.
 | `regional_analysis.png` | Regional performance chart |
 | `loss_categories.png` | Loss-making sub-categories chart |
 | `monthly_trend.png` | Monthly sales trend chart |
+
+
+🔗 [Live Power BI Dashboard](https://app.powerbi.com/groups/me/reports/41e7210a-956f-41ad-aeab-573ca8ba2363)
